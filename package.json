@@ -44,13 +44,13 @@
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "appium": "^2.19.0",
-    "appium-flutter-driver": "^2.19.0",
+    "appium": "^3.6.0",
+    "appium-flutter-driver": "^3.10.0",
     "dotenv": "^16.4.5",
     "pino": "^8.19.0",
     "pino-pretty": "^10.3.1",
     "puppeteer-core": "^24.37.2",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.1",
     "webdriverio": "^9.24.0",
     "ws": "^8.19.0"
   },
