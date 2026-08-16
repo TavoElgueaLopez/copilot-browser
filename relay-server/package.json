@@ -14,7 +14,7 @@
   "dependencies": {
     "dotenv": "^17.2.4",
     "puppeteer-core": "^24.37.2",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "ws": "^8.19.0"
   }
 }
